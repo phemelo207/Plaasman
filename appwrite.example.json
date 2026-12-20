@@ -1,0 +1,7 @@
+{
+  "APPWRITE_ENDPOINT": "https://YOUR_REGION.cloud.appwrite.io/v1",
+  "APPWRITE_PROJECT": "YOUR_PROJECT_ID",
+  "APPWRITE_TEAM": "family_farm",
+  "APPWRITE_BUCKET": "cattle_photos",
+  "APPWRITE_FUNCTION": "herd"
+}
